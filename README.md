@@ -2,7 +2,7 @@
 
 I'm Zedruc, hobby developer from Germany.  
 
-Mostly work on frontend stuff, though I really prefer just working on backend and more logical problems as my design skills are substandard to put it lightly  
+Though I work on frontend a lot, I also enjoy doing backend work using the Bun runtime or system programming in C.  
 
 I use GitHub to share some of my personal projects, nothing serious  
 
@@ -12,10 +12,10 @@ Though I do run [24scope](https://zedruc.net/24scope), that's a bit serious 👀
 
 ### Tools and Technologies
 
-For frontend things
+For frontend
 * Vue.js, Vite, TypeScript
 
-For everything thats fun (backend)
+For all things backend
 * (also) TypeScript, Nginx, Docker
 * MongoDB, SQLite
 
@@ -25,7 +25,7 @@ For everything thats fun (backend)
 
 * 🥁 I like to play drums
 * 🛩️ I'm a licensed private pilot PPL(A)
-* 💻 I for some reason decided to spend hours debugging code as a hobby
+* 💻 I for some reason decided to spend hours upon hours debugging code as a hobby
 
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)](#)
