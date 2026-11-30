@@ -6,8 +6,6 @@ Though I work on frontend a lot, I also enjoy doing backend work using the Bun r
 
 I use GitHub to share some of my personal projects, nothing serious  
 
-Though I do run [24scope](https://zedruc.net/24scope), that's a bit serious 👀
-
 ---
 
 ### Tools and Technologies
